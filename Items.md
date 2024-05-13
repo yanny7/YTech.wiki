@@ -1,1 +1,1 @@
-- Antler - Drops from [Deer](Mobs#Deer)
+- Antler - Drops from [Deer](Mobs#deer)
