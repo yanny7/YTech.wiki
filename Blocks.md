@@ -52,6 +52,16 @@ Right-click with items to fill internal buffer.
 
 If filled with correct items and mob is attached, mob start circling around millstone and when finished, result items pop out.
 
+### Potter's Wheel
+
+Used for pottery.
+
+Right-click with Clay Ball or Clay Block to add clay.
+
+Right-click with empty hand to get result.
+
+Right-click while sneaking to get all clay back.
+
 ### Primitive Alloy Smelter
 
 Used for alloying items.

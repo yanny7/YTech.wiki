@@ -14,6 +14,10 @@ Used for making Bread.
 
 Used for making [Unfired Brick](#unfired-brick). Doesn't consume while crafting, but uses durability.
 
+### Chlorite Bracelet
+
+Increases luck when worn. **Needs CuriosAPI mod.**
+
 ### Clay Bucket
 
 Similar to bucket, can hold Water and Lava.
@@ -78,6 +82,9 @@ Similar to Lava Bucket
 
 Crafting ingredient.
 
+### Lion Man
+Increases attack damage when worn. **Needs CuriosAPI mod**
+
 ### Mammoth Tusk
 
 Drops from [Woolly Mammoth](Mobs#woolly-mammoth).
@@ -98,6 +105,10 @@ Drops from [Woolly Rhino](Mobs#woolly-rhino).
 
 Crafting tool.
 
+### Shell Beads
+
+Will extend the time under water when worn. **Needs CuriosAPI mod.**
+
 ### Unfired Brick
 
 Crafting ingredient.
@@ -110,9 +121,17 @@ Crafting ingredient.
 
 Drops from [Deer](Mobs#deer).
 
+### Venus of Hohle Fels
+
+Small chance to apply bonemeal effect on crops around. **Needs CuriosAPI mod.**
+
 ### Water Clay Bucket
 
 Similar to Water Bucket.
+
+### Wild Horse
+
+Increases speed when worn. **Needs CuriosAPI mod.**
 
 
 # Material Items
