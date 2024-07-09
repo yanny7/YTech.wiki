@@ -103,7 +103,7 @@ Drops from [Woolly Rhino](Mobs#woolly-rhino).
 
 ### Sharp Flint
 
-Crafting tool.
+Weapon and crafting tool.
 
 ### Shell Beads
 
@@ -153,11 +153,11 @@ Crafting ingredient.
 
 ### Files
 
-Crafting tool. Doesn't consume while crafting, but uses durability.
+Weapon and crafting tool. Doesn't consume while crafting, but uses durability.
 
 ### Hammers
 
-Crafting tool. Doesn't consume while crafting, but uses durability.
+Weapon and crafting tool. Doesn't consume while crafting, but uses durability.
 
 ### Knives
 
@@ -177,7 +177,7 @@ Crafting ingredient.
 
 ### Saws
 
-Crafting tool. Doesn't consume while crafting, but uses durability.
+Weapon and crafting tool. Doesn't consume while crafting, but uses durability.
 
 ### Saw Blades
 
