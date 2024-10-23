@@ -4,6 +4,8 @@
 - [List of new blocks](Blocks)
 - [List of new mobs](Mobs)
 
+- [KubeJS API](KubeJS)
+
 ## Changes to vanilla Minecraft
 
 - Forces valid tool for logs and dirt

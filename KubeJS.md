@@ -1,0 +1,82 @@
+# KubeJS recipes API
+
+## Alloying
+
+```javascript
+event.ytech.alloying(output, input1, input2)
+    .minTemp(1000)      // optional, default 1000
+    .smeltingTime(200); // optional, default 200
+```
+
+## Block Hit
+
+```javascript
+event.ytech.block_hit(output, input, block);
+```
+
+## Drying
+
+```javascript
+event.ytech.drying(output, input)
+    .dryingTime(200); // optional, default 1200
+```
+
+## Hammering
+
+```javascript
+event.ytech.hammering(output, input);
+    .tool(toolItem);
+```
+
+## Milling
+
+```javascript
+event.ytech.milling(output, input);
+    .bonusChance(chance); // optional, default 0.5f
+```
+
+## Pottery
+
+```javascript
+event.ytech.pottery(output, clayCount);
+```
+
+## Smelting
+
+```javascript
+event.ytech.smelting(output, input)
+    .inputCount(count)    // optional, default 1
+    .mold(moldItem)       // optional, default empty
+    .minTemp(temperature) // optional, default 1000
+    .smeltingTime(time);  // optional, default 200
+```
+
+## Tanning
+
+```javascript
+event.ytech.tanning(output, input)
+    .tool(toolItem)   // optional, default empty
+    .hitCount(count); // optional, default 5
+```
+
+## Shapeless Crafting
+
+- Same like vanilla shapeless, but damageable tools aren't consumed, but damaged
+
+```javascript
+event.ytech.remaining_shapeless_crafting(...)
+```
+
+- Same like vanilla shapeless, but damageable tools aren't consumed but damaged and parts are not consumed (item tag ytech:parts)
+
+```javascript
+event.ytech.remaining_part_shapeless_crafting(...)
+```
+
+## Shaped crafting
+
+- Same like vanilla shaped, but damageable tools aren't consumed, but damaged
+
+```javascript
+event.ytech.remaining_shaped_crafting(...)
+```
