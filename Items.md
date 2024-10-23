@@ -6,6 +6,14 @@ Drops from [Deer](Mobs#deer).
 
 Similar to Bundle, but stores only 16 items.
 
+### Beeswax
+
+Used for making tool parts.
+
+### Bone Needle
+
+Crafting tool.
+
 ### Bread Dough
 
 Used for making Bread.
@@ -76,7 +84,7 @@ Crafting ingredient.
 
 ### Lava Clay Bucket
 
-Similar to Lava Bucket
+Similar to Lava Bucket, single use only.
 
 ### Leather Strips
 
@@ -116,6 +124,21 @@ Crafting ingredient.
 ### Unfired Clay Bucket
 
 Crafting ingredient.
+
+### Unfired Decorated Pot
+
+Crafting ingredient.
+
+### Unfired Flower Pot
+
+Crafting ingredient.
+
+### Unlit Torch
+
+Crafting ingredient.
+
+Right-click fire, Lantern, Campfire, Fire Pit, Torch or any Lit machine to craft Torch.
+Right-click soul_fire, Soul Lantern, Soul Campfire or Soul Torch to craft Soul Torch.
 
 ### Venison
 
@@ -163,9 +186,21 @@ Weapon and crafting tool. Doesn't consume while crafting, but uses durability.
 
 Weapon and crafting tool. Doesn't consume while crafting, but uses durability.
 
+### Molds
+
+Crafting ingredient with 16 durability, used in [Primitive Smelter](Blocks#primitive-smelter)
+
 ### Mortar and Pestles
 
 Crafting tool. Doesn't consume while crafting, but uses durability.
+
+### Parts
+
+Crafting ingredient. Not used when crafting with Sand Mold.
+
+### Patterns
+
+Crafting ingredient.
 
 ### Plates
 
@@ -174,6 +209,10 @@ Crafting ingredient.
 ### Rods
 
 Crafting ingredient.
+
+### Sand Molds
+
+Crafting ingredient, used in [Primitive Smelter](Blocks#primitive-smelter)
 
 ### Saws
 
@@ -186,3 +225,7 @@ Crafting ingredient.
 ### Spears
 
 Throwable weapon similar to Trident.
+
+### Unfired Molds
+
+Crafting ingredient.

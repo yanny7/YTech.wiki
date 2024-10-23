@@ -31,6 +31,8 @@ Right-click while holding sticks in both hands to lit (`40% chance`). Can be lit
 
 Right-click with any burnable item to increase burning level `min(15, burningLevel + log10(itemBurnTime))`. 
 
+Right-click with raw food for cooking. Each level below 15 decreases cooking speed by 1/16
+
 Light level depends on burning level `min(15, burningLevel * 2)`.
 Burning level slowly decreases over time.
 
