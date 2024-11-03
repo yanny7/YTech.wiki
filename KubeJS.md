@@ -73,10 +73,32 @@ event.ytech.remaining_shapeless_crafting(...)
 event.ytech.remaining_part_shapeless_crafting(...)
 ```
 
-## Shaped crafting
+## Shaped Crafting
 
 - Same like vanilla shaped, but damageable tools aren't consumed, but damaged
 
 ```javascript
 event.ytech.remaining_shaped_crafting(...)
+```
+
+## Workspace Crafting
+
+- In-world crafting recipes in 3x3x3 grid
+
+```javascript
+event.ytech.workspace_crafting(
+        output,  // crafting result
+        pattern, // pattern of layers e.g.: {bottom: ['XXX','XXX','XXX'], middle: ['XXX','XXX','XXX'], top: ['XXX','XXX','XXX']}
+        keys,    // ingredient mapping e.g.: {X: 'minecraft:andesite'}
+    );
+```
+or
+```javascript
+event.ytech.workspace_crafting(
+        output,  // crafting result
+        bottom,  // bottom layer pattern like for shaped crafting (['XXX','XXX','XXX'])
+        middle,  // middle layer pattern like for shaped crafting (['XXX','XXX','XXX'])
+        top,     // top layer pattern like for shaped crafting (['XXX','XXX','XXX'])
+        keys,    // ingredient mapping e.g.: {X: 'minecraft:andesite'}
+    );
 ```

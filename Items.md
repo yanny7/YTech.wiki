@@ -222,6 +222,10 @@ Weapon and crafting tool. Doesn't consume while crafting, but uses durability.
 
 Crafting ingredient.
 
+### Shears
+
+Works same like vanilla shears.
+
 ### Spears
 
 Throwable weapon similar to Trident.
