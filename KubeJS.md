@@ -3,7 +3,7 @@
 ## Alloying
 
 ```javascript
-event.ytech.alloying(output, input1, input2)
+event.recipes.ytech.alloying(output, input1, input2)
     .minTemp(1000)      // optional, default 1000
     .smeltingTime(200); // optional, default 200
 ```
@@ -11,40 +11,40 @@ event.ytech.alloying(output, input1, input2)
 ## Block Hit
 
 ```javascript
-event.ytech.block_hit(output, input, block);
+event.recipes.ytech.block_hit(output, input, block);
 ```
 
 ## Drying
 
 ```javascript
-event.ytech.drying(output, input)
+event.recipes.ytech.drying(output, input)
     .dryingTime(200); // optional, default 1200
 ```
 
 ## Hammering
 
 ```javascript
-event.ytech.hammering(output, input);
+event.recipes.ytech.hammering(output, input);
     .tool(toolItem);
 ```
 
 ## Milling
 
 ```javascript
-event.ytech.milling(output, input);
+event.recipes.ytech.milling(output, input);
     .bonusChance(chance); // optional, default 0.5f
 ```
 
 ## Pottery
 
 ```javascript
-event.ytech.pottery(output, clayCount);
+event.recipes.ytech.pottery(output, clayCount);
 ```
 
 ## Smelting
 
 ```javascript
-event.ytech.smelting(output, input)
+event.recipes.ytech.smelting(output, input)
     .inputCount(count)    // optional, default 1
     .mold(moldItem)       // optional, default empty
     .minTemp(temperature) // optional, default 1000
@@ -54,7 +54,7 @@ event.ytech.smelting(output, input)
 ## Tanning
 
 ```javascript
-event.ytech.tanning(output, input)
+event.recipes.ytech.tanning(output, input)
     .tool(toolItem)   // optional, default empty
     .hitCount(count); // optional, default 5
 ```
@@ -64,13 +64,13 @@ event.ytech.tanning(output, input)
 - Same like vanilla shapeless, but damageable tools aren't consumed, but damaged
 
 ```javascript
-event.ytech.remaining_shapeless_crafting(...)
+event.recipes.ytech.remaining_shapeless_crafting(...)
 ```
 
 - Same like vanilla shapeless, but damageable tools aren't consumed but damaged and parts are not consumed (item tag ytech:parts)
 
 ```javascript
-event.ytech.remaining_part_shapeless_crafting(...)
+event.recipes.ytech.remaining_part_shapeless_crafting(...)
 ```
 
 ## Shaped Crafting
@@ -78,7 +78,7 @@ event.ytech.remaining_part_shapeless_crafting(...)
 - Same like vanilla shaped, but damageable tools aren't consumed, but damaged
 
 ```javascript
-event.ytech.remaining_shaped_crafting(...)
+event.recipes.ytech.remaining_shaped_crafting(...)
 ```
 
 ## Workspace Crafting
@@ -86,7 +86,7 @@ event.ytech.remaining_shaped_crafting(...)
 - In-world crafting recipes in 3x3x3 grid
 
 ```javascript
-event.ytech.workspace_crafting(
+event.recipes.ytech.workspace_crafting(
         output,  // crafting result
         pattern, // pattern of layers e.g.: {bottom: ['XXX','XXX','XXX'], middle: ['XXX','XXX','XXX'], top: ['XXX','XXX','XXX']}
         keys,    // ingredient mapping e.g.: {X: 'minecraft:andesite'}
@@ -94,7 +94,7 @@ event.ytech.workspace_crafting(
 ```
 or
 ```javascript
-event.ytech.workspace_crafting(
+event.recipes.ytech.workspace_crafting(
         output,  // crafting result
         bottom,  // bottom layer pattern like for shaped crafting (['XXX','XXX','XXX'])
         middle,  // middle layer pattern like for shaped crafting (['XXX','XXX','XXX'])
