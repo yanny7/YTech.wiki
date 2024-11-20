@@ -21,6 +21,13 @@ event.recipes.ytech.drying(output, input)
     .dryingTime(200); // optional, default 1200
 ```
 
+## Chopping
+
+```javascript
+event.recipes.ytech.chopping(output, input, tool)
+    .hitCount(4); // optional, default 3
+```
+
 ## Hammering
 
 ```javascript
