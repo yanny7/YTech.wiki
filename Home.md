@@ -14,3 +14,7 @@
     - Chicken -> [Fowl](Mobs#fowl)
     - Pig -> [Wild Boar](Mobs#wild-boar)
     - Sheep -> [Mouflon](Mobs#mouflon)
+- Finite water
+- Crops needs hydrated farmland to grow
+- Farmland has chance to consume water source
+- Farmland isn't hydrated from flowing water

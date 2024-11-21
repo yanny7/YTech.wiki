@@ -1,6 +1,12 @@
-### Aqueduct
+### Amphora
 
-Aqueduct is used as storage and transportation for water. When raining and exposed to sky, it generates water.
+Stores 8 stacks of same stackable item.
+
+Right-click while holding item to insert.
+
+Right-click while sneaking for extracting stack.
+
+Right-click with empty hand for extracting single item.
 
 ### Aqueduct Fertilizer
 
@@ -109,11 +115,51 @@ Decoration Block.
 
 Decoration Block.
 
+### Tool Rack
+
+Stores 16 non-stackable items.
+
+Right-click while holding item to insert.
+
+Right-click while sneaking for extracting stack.
+
+Right-click with empty hand for extracting single item.
+
+### Tree Stump
+
+Used for chopping logs.
+
+### Well Pulley
+
+Used for generating water. Water abundance is given by location.
+
+Use [Divining Rod](Items#divining-rod) for detecting water abundance.
+
+Dry biome generate half of base amount.
+
+Wet biome generate twice of base amount.
+
+### Wooden Box
+
+Stores 9 stacks of items.
+
+Right-click while holding item to insert.
+
+Right-click while sneaking for extracting stack.
+
+Right-click with empty hand for extracting single item.
+
 
 # Material Blocks
 
 These blocks can be made from various materials like Wood, Copper, Iron, Bronze...
 
+
+### Aqueducts
+
+Aqueduct is used as storage and transportation for water. When raining and exposed to sky, it generates water.
+
+Capacity is based on type (Mudbrick 500mB, Terracotta 1000mB, Stone 2000mB)
 
 ### Drying Racks
 

@@ -34,6 +34,10 @@ Similar to bucket, can hold Water and Lava.
 
 Cooked version of [Venison](#venison).
 
+### Divining Rod
+
+Used for detecting water abundance.
+
 ### Dried Beef
 
 [Dried](Blocks#drying-racks) version of Beef.

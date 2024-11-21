@@ -32,6 +32,7 @@ event.recipes.ytech.chopping(output, input, tool)
 
 ```javascript
 event.recipes.ytech.hammering(output, input);
+    .hitCount(4); // optional, default 3
     .tool(toolItem);
 ```
 
