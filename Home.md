@@ -3,8 +3,8 @@
 - [List of new items](Items)
 - [List of new blocks](Blocks)
 - [List of new mobs](Mobs)
-
 - [KubeJS API](KubeJS)
+- [Configuration](Configuration)
 
 ## Changes to vanilla Minecraft
 
