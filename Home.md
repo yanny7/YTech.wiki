@@ -18,3 +18,5 @@
 - Crops needs hydrated farmland to grow
 - Farmland has chance to consume water source
 - Farmland isn't hydrated from flowing water
+
+*_All changes to vanilla are configurable and can be disabled_*
