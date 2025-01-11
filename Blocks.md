@@ -99,6 +99,8 @@ Each chimney adds 50°C to machine and each type of chimney can be stacked up to
 
 Passively generates loot using [Mesh](Items#meshes) durability. Each mesh type provide different loot.
 
+Needs flowing water above. Flowing water level affects chance for getting loot.
+
 ### Terracotta Bricks
 
 Crafting ingredient.
