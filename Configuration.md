@@ -72,6 +72,9 @@ Configuration is split to two categories
 - `rainingFillAmount` - amount of which will be aqueduct filled per nth tick when raining
 - `rainingFillPerNthTick` - how often should be filled aqueduct when raining (1 - every tick, 20 - every second)
 - `validBlockForRaining` - if aqueduct must see sky and must be in valid biome where is raining when raining for filling
+- `drippingFillAqueduct` - if dripping using Dripstone fill aqueduct
+- `drippingFillAmount` - amount of which will be aqueduct filled per nth tick when dripping
+- `drippingFillPerNthTick` - how often should be filled aqueduct when dripping (1 - every tick, 20 - every second)
 
 #### Aqueduct Valve
 

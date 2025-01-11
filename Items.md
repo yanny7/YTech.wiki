@@ -190,6 +190,10 @@ Weapon and crafting tool. Doesn't consume while crafting, but uses durability.
 
 Weapon and crafting tool. Doesn't consume while crafting, but uses durability.
 
+### Meshes
+
+Used in [Strainer](Blocks#strainer). Each mesh type provides different loot.
+
 ### Molds
 
 Crafting ingredient with 16 durability, used in [Primitive Smelter](Blocks#primitive-smelter)

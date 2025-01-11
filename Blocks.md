@@ -95,6 +95,10 @@ Crafting ingredient.
 Can be placed on top of [Primitive Smelter](#primitive-smelter) and [Primitive Alloy Smelter](#primitive-alloy-smelter).
 Each chimney adds 50°C to machine and each type of chimney can be stacked up to 4 blocks.
 
+### Strainer
+
+Passively generates loot using [Mesh](Items#meshes) durability. Each mesh type provide different loot.
+
 ### Terracotta Bricks
 
 Crafting ingredient.

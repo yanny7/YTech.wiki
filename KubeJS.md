@@ -98,6 +98,7 @@ event.recipes.ytech.workspace_crafting(
         output,  // crafting result
         pattern, // pattern of layers e.g.: {bottom: ['XXX','XXX','XXX'], middle: ['XXX','XXX','XXX'], top: ['XXX','XXX','XXX']}
         keys,    // ingredient mapping e.g.: {X: 'minecraft:andesite'}
+        tool     
     );
 ```
 or
@@ -108,5 +109,6 @@ event.recipes.ytech.workspace_crafting(
         middle,  // middle layer pattern like for shaped crafting (['XXX','XXX','XXX'])
         top,     // top layer pattern like for shaped crafting (['XXX','XXX','XXX'])
         keys,    // ingredient mapping e.g.: {X: 'minecraft:andesite'}
+        tool
     );
 ```
