@@ -31,7 +31,7 @@ event.recipes.ytech.chopping(output, input, tool)
 ## Hammering
 
 ```javascript
-event.recipes.ytech.hammering(output, input);
+event.recipes.ytech.hammering(output, input)
     .hitCount(4); // optional, default 3
     .tool(toolItem);
 ```
@@ -39,7 +39,7 @@ event.recipes.ytech.hammering(output, input);
 ## Milling
 
 ```javascript
-event.recipes.ytech.milling(output, input);
+event.recipes.ytech.milling(output, input)
     .bonusChance(chance); // optional, default 0.5f
 ```
 
